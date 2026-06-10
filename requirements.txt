@@ -1,0 +1,6 @@
+numpy
+sounddevice
+soundfile
+librosa
+PySide6
+pyqtgraph
